@@ -1,2 +1,2 @@
 # inf_MLP
-Školní projekt zaměřující se na vytvoření neuronové sítě v čistém pythonu bez knihoven k tomu určených v rámci zachování viditelnosti veškerých výpočtů.
+A school project focused on creating a neural network in pure Python without using dedicated libraries, in order to maintain full transparency of all calculations.

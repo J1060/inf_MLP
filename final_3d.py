@@ -35,16 +35,16 @@ vispy.app.use_app('pyqt5')
 
 INPUT_SIZE = 2
 NUM_HIDDEN_LAYERS = 3
-HIDDEN_SIZE = 12
+HIDDEN_SIZE = 24
 OUTPUT_SIZE = 1
-LEARNING_RATE = 0.00004
+LEARNING_RATE = 0.0001
 EPOCHS = 128
 LEAKY_RELU_ALPHA = 0.01
 PRINT_EVERY = 1
 FUNKCE = "y = x * cos(x ^ 2)"
 ROZSAH_TRAIN_DAT = "-8 8"
-DATA_FILE = "train\\vlny.txt"
-TEST_DATA = "train\\vlny.txt"
+DATA_FILE = "train\\tr_xcos(x)16.txt"
+TEST_DATA = "train\\tr_xcos(x)16.txt"
 SPEED = 64
 
 '''''
