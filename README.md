@@ -1,2 +1,2 @@
 # inf_MLP
-A school project focused on creating a neural network in pure Python without using dedicated libraries, in order to maintain full transparency of all calculations.
+A school project exploring the implementation of a neural network from scratch in pure Python, without relying on specialized libraries, to ensure full transparency and understanding of every computational step.
